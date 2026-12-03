@@ -1,0 +1,43 @@
+{
+  "checkedAt": "2026-12-03",
+  "google": {
+    "verified": true,
+    "method": "Direct public Google Maps verification",
+    "csvName": "TRATTORIA 庭 BY FARM AKIRA",
+    "weeklyHours": {
+      "日曜日の営業時間": "11:00-22:00",
+      "月曜日の営業時間": "11:00-22:00",
+      "火曜日の営業時間": "11:00-22:00",
+      "水曜日の営業時間": "",
+      "木曜日の営業時間": "11:00-22:00",
+      "金曜日の営業時間": "11:00-22:00",
+      "土曜日の営業時間": "11:00-22:00"
+    },
+    "checkedDate": "2026-12-03",
+    "source": "https://www.google.com/maps?cid=7904963287432381764"
+  },
+  "sources": [
+    "https://www.google.com/maps?cid=7904963287432381764",
+    "https://www.farm-akira.com/trattoria-niwa",
+    "https://www.tablecheck.com/ja/shops/trattoria-niwa/reserve"
+  ],
+  "photoSource": {
+    "folder": "14E_SkLhF-xwd797McV6lgv5gArYQsZ3B",
+    "hero": {
+      "driveId": "15lbBUD3WiRTlFuDI5NKcLhl1ETOV39U5",
+      "title": "表参道　イタリアン　ディナーランチおしゃれ.jpg",
+      "width": 640,
+      "height": 427
+    },
+    "detail": {
+      "driveId": "1nHeDFvDCHCIJ_KDl3umcpjwo5qlcpFeX",
+      "title": "IMG_4692.JPG",
+      "width": 1400,
+      "height": 934
+    }
+  },
+  "omissions": [
+    "通常時間はGoogle CSVを優先して日英を統一。GoogleMaps公開名/NAP最終直接確認は親担当。",
+    "Instagramプロフィールの直接取得はwebアクセス制限。店舗のオーナー投稿にあるURLとの一致は確認済み。"
+  ]
+}
